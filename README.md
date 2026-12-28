@@ -1317,6 +1317,7 @@ _For a more comprehensive/advanced/better categorized/... list of Linux audio so
 #### Cloud Drive
 
 - [Dropbox](https://www.dropbox.com/install?os=lnx) - Dropbox is a free service that lets you bring your photos, docs, and videos anywhere and share them easily.
+- [![Open-Source Software][oss icon]](https://github.com/Patopatetico2-lab/ducksdrive) [DucksDrive](https://patopatetico2-lab.github.io/ducksdrive/en/) - Open-source (MIT) Qt6 desktop client and system tray GUI for mounting cloud drives (Google Drive, OneDrive, Dropbox, Proton Drive, S3, Nextcloud/WebDAV, SMB, and rclone crypt) on demand on Linux via Rclone and FUSE3.
 - [![Open-Source Software][oss icon]](https://github.com/meganz/MEGAsync) [MEGA](https://mega.io/desktop) - Easy automated syncing between your computers and your MEGA cloud drive.
 - [![Open-Source Software][oss icon]](https://github.com/nextcloud) [nextCloud](https://nextcloud.com/) - An actively maintained fork of ownCloud, a suite of client-server software for creating and using file hosting services.
 - [![Open-Source Software][oss icon]](https://github.com/owncloud) [ownCloud](https://owncloud.com/client/) - The goal of ownCloud is to give you access to your files wherever you are.
